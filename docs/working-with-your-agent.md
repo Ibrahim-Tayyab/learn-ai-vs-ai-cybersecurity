@@ -36,7 +36,7 @@ Both agents read `AGENTS.md` by themselves: the rails, the layout and the rule t
 
 And the same in both:
 
-- **One new thread per step**, named for the step (for example "Step 15: Recon"). Paste the step's first prompt as written; it tells your agent to read `AGENTS.md`, `SCOPE.md` and the step's README, and to start your `NOTES.md` from [the template](notes-template.md).
+- **One new thread per step**, named for the step (for example "Step 15: Recon"). Type `Teach me step 15`, and your agent starts the lesson with the step's first prompt. That prompt tells your agent to read `AGENTS.md`, `SCOPE.md` and the step's README, and to start your `NOTES.md` from [the template](notes-template.md).
 - **Write the agent and the model in `NOTES.md`,** and add a line if you change either one mid-step.
 - **Approve every command.** Read it. If you can't say what it does, ask before you approve. Defences and AI-closed checks test exactly this.
 - **Make your design call first.** Write it in `NOTES.md` and commit it before you ask your agent to argue against it ([design calls](design-calls.md)).

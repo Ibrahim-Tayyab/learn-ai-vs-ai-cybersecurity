@@ -2,6 +2,9 @@
 
 For learners taking **AI vs. AI** in a class. Two pages, two jobs: this page, once, at the start of the semester; then [Your class, week by week](classes/README.md), every week.
 
+> [!IMPORTANT]
+> **🧑‍🏫 The AI teaches this bootcamp. You don't read it like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`: your agent starts teaching by itself, from Step 00. It reads the step pages, gives you directions, asks you questions and checks your work ([how to use this bootcamp](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)). In class your instructor teaches beside it. At home, your agent is your teacher.
+
 ## Start here, at the start of the semester
 
 1. **Read the [README](../README.md),** [ETHICS.md](../ETHICS.md) and [Safety and scope](safety-and-scope.md). This bootcamp teaches attacks; the rails are what make that legal and safe.

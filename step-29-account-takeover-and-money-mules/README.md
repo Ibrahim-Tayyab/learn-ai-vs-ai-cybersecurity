@@ -1,5 +1,7 @@
 # Step 29: Account Takeover and Money Mules
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 29` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 This is the pattern behind the Bank of Khyber case: logins from thousands of addresses, then money moved fast into dozens of accounts and wallets. You build the bank's defences: velocity limits per account and per device, new-device and impossible-travel signals, limits on new payees, a hold-and-review queue for risky transfers, and a query that finds money fanning out to many wallets. You test them by replaying synthetic logs of a takeover from thousands of addresses into your own detector, never by sending real traffic.
 
 > 🏦 **Valmora's ask:** Farah reads the Bank of Khyber report every morning. She wants Valmora to notice a takeover in minutes, hold the money before it leaves, and find the mule accounts it was heading for.
@@ -172,6 +174,14 @@ Use the work-checker skill on step-29-account-takeover-and-money-mules. Then run
 - The takeover replay raises a case within minutes and holds risky transfers before money leaves.
 - The fan-out query names the synthetic mule accounts.
 - Honest customers held stays within your design call.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Give me one account's activity at a time and ask me whether it is a customer, a thief or a mule. Then ask me what I do to an honest customer whom I stop by mistake. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

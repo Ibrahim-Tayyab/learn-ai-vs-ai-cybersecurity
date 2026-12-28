@@ -1,5 +1,7 @@
 # Step 16: Web Application Attacks
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 16` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Valmora's website and a practice app teach the web's worst holes: injection, broken access control and cross-site scripting. You find each one with your AI agent driving OWASP ZAP, sqlmap and ffuf against your own lab targets, then you fix the code, add a web firewall rule, and write a test that proves the hole stays shut. The attacks are run only on apps you own.
 
 > 🏦 **Valmora's ask:** Valmora's new customer portal was built fast. Farah wants to know, before customers do, whether a login box can be fooled into handing over someone else's account.
@@ -179,6 +181,14 @@ Use the work-checker skill on step-16-web-application-attacks. Then run every te
 - Each finding's test fails on the old code and passes on the fix.
 - The firewall rules block each attack with the fix removed.
 - No attack ran outside the lab (`SCOPE.md` and the scope log).
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one weakness that I found in the practice app. Ask me why it worked, what fixes it in the code and what only hides it. Then ask me which rule would now detect it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

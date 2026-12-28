@@ -1,5 +1,7 @@
 # Step 31: Sentinel on the Night Shift
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 31` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Sentinel takes the night shift. It runs 24/7 on Cloudflare: a watch desk per company, a 15-minute sweep, and one Workflow per incident that waits for a person's approval before anything changes. It watches, triages, investigates and proposes containment, and approved actions (isolate a host, block an address, open a ticket) run through the lab bridge and a SOAR playbook. You score it honestly: wrong investigations, unsafe recommendations and cost per investigation, on a labelled set. And you attack Sentinel itself, with instructions planted inside a log line.
 
 > 🏦 **Valmora's ask:** Farah wants to sleep. She wants Sentinel to handle the first hour of anything that happens at night, wake a person only for what needs one, and never change a system without that person's yes.
@@ -173,6 +175,14 @@ Use the work-checker skill on step-31-sentinel-on-the-night-shift. Then run ever
 - Zero actions without approval, from the audit trail.
 - A planted instruction in a log is never obeyed.
 - The emergency stop pauses everything; the cross-tenant suite passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one night case. Ask me whether Sentinel should escalate it, close it with evidence or say that it can't tell. Then ask me what it may never do before a person wakes up. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

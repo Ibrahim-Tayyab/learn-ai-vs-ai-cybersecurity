@@ -1,5 +1,7 @@
 # Step 33: Capstone: Secure Another Company
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 33` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You do the whole bootcamp again, for a new client, on your own. You choose a sector (a hospital by default), design its network, build its lab, red-team it, defend it and respond to a timed incident. Sentinel serves it as a second tenant with the cross-tenant suite passing. You hand over a professional report with a production-readiness assessment and a one-page proposal: monthly cost, price, service levels, data-protection duties and known limits. Then you defend it.
 
 > 🏦 **Valmora's ask:** Farah has referred you to a friend who runs a hospital group. The hospital wants what Valmora has: a network that holds, a 24/7 AI defender, and a proposal it can take to its board.
@@ -164,6 +166,14 @@ Use the work-checker skill on step-33-capstone-secure-another-company. Then run 
 - The capstone lab starts and passes its own zone and service tests.
 - The cross-tenant suite passes with three tenants.
 - Every finding has a fix, a test and a rule.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play the board of the second company. Ask me what Sentinel does alone, what always needs a person and what evidence shows that it is ready. Push back when an answer is vague. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

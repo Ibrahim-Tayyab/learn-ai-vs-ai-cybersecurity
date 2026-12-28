@@ -1,5 +1,7 @@
 # Step 28: OTP Done Right
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 28` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 One-time passwords protect most of the world's bank transfers, and attackers have learned to get customers to read them out. You make Valmora's OTP mean what the customer thinks it means: bound to this amount and this payee, short-lived, limited in attempts, and paused after a SIM or device change. Then you try the two tricks that defeat weak OTPs, in your own lab: an OTP relayed by a fake support bot, and an OTP reused for another payee.
 
 > 🏦 **Valmora's ask:** A customer at another bank read an OTP to a "support agent" who called about a blocked card, and lost her savings. Farah wants Valmora's OTP to be useless to anyone who gets it by tricking a customer.
@@ -162,6 +164,14 @@ Use the work-checker skill on step-28-otp-done-right. Then run every test and ch
 - An OTP works only for its own amount and payee.
 - Expired codes and too many attempts are refused.
 - A SIM or device change pauses new payees and large transfers.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play a customer who is on the phone with a "bank officer" who wants the code. Ask me how the message and the bank's design protect you. Then ask me what the design can't fix. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

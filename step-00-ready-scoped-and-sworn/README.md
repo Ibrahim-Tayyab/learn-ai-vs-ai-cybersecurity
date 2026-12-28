@@ -1,5 +1,7 @@
 # Step 00: Ready, Scoped and Sworn
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts this step by itself and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Before you touch a single tool, you set up the three things every ethical hacker works inside: a promise, a fence and a safe place to practise. You check you're ready, sign the ethics pledge, write the scope that names the only systems you may attack, prove that your agent can't reach anything outside it, and start Valmora Bank's ready-made lab on your own laptop. You finish by stopping the whole lab with one command, because the first thing a defender needs is a way to stop.
 
 > 🏦 **Valmora's ask:** Farah, Valmora's CISO, will let you near her bank only once you've signed what you will and won't do, written down exactly what you may touch, and shown her that your AI assistant physically can't go anywhere else.
@@ -177,6 +179,14 @@ Use the work-checker skill on step-00-ready-scoped-and-sworn. Then run every tes
 - nmap run directly on the laptop is denied in both.
 - From Kali, your home router and a public website are both unreachable.
 - `lab/status.sh` shows every node running; `lab/down.sh` stops everything in under 30 seconds.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me to say in my own words what I promised, which systems I may touch and how I stop everything. Then give me one tempting target outside my scope, and ask me what I do. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

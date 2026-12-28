@@ -1,5 +1,7 @@
 # Step 36: Timed Practice and Booking
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 36` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You sit the mocks under exam conditions: two timed mocks of each PCCD-F paper, written for this bootcamp and never copied from real exams. Paper N's mocks are 100 questions in 120 minutes; Paper S's are 60 questions in 60 minutes. When both mocks of a paper reach 80% or better with no domain below 60%, you've met the readiness gate: you sit that PCCD-F paper, and after passing it, you book the exam it mirrors.
 
 > 🏦 **Valmora's ask:** Farah has the exam budget approved. She'll release it for each exam the day you show her the two mock scores that pass the gate.
@@ -137,6 +139,14 @@ Use the work-checker skill on step-36-timed-practice-and-booking. Then run every
 
 - Each mock was sat as one timed sitting and scored by domain.
 - The gate is checked per paper from both mocks.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what my scores say about whether I am ready, and what they can't say. Then ask me why I missed the questions I missed: knowledge, reading or time. Don't open the mocks. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

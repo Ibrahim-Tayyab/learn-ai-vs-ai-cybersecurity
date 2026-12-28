@@ -1,5 +1,7 @@
 # Step 20: Endpoints
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 20` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Desktops and laptops are where staff click, where malware lands and where an attacker's foothold usually begins. You give Valmora's endpoints logging and response, limit what programs may run, and set the standard for encrypting their disks. Then you run a harmless, known test payload on a lab desktop and make sure it is caught, using Atomic Red Team, the standard safe way to test detections.
 
 > 🏦 **Valmora's ask:** A teller clicked a link last month; nothing happened, as far as anyone knows. Farah wants to know next time, within minutes, and to stop the program that shouldn't run before it does harm.
@@ -165,6 +167,14 @@ Use the work-checker skill on step-20-endpoints. Then run every test and check t
 - A safe test payload raises an alert within minutes.
 - An unapproved binary is blocked or logged as your design call says.
 - Each Atomic test is caught or recorded as a gap.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what behaviour gives an attacker away on a desktop when the file itself looks clean. Then ask me what my rules might stop by mistake. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

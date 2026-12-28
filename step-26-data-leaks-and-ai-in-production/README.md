@@ -1,5 +1,7 @@
 # Step 26: Data Leaks and AI in Production
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 26` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 An AI worker can leak data in ways a normal app can't: through a link it writes, an image URL it renders, or an API key someone left in a repo. You try each in your lab, then build the controls a bank needs to run AI in production: output filters, an egress allow-list, personal-data redaction, keys and per-tool access control, a model gateway that logs every call, an AI audit trail, and cost and rate limits. The test at the end is a question an auditor will ask: "what did the agent do?"
 
 > 🏦 **Valmora's ask:** Valmora's regulator will ask two questions about any AI it runs: can it leak customer data, and can you show what it did? Farah wants yes and yes, with evidence.
@@ -166,6 +168,14 @@ Use the work-checker skill on step-26-data-leaks-and-ai-in-production. Then run 
 - No account number leaks through a link, image or tool output.
 - A runaway loop stops at its limit.
 - The audit trail answers "what did the agent do?" for any session.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me for two ways that data could leave through an answer that looks harmless. Then ask me what my logs would show an investigator. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

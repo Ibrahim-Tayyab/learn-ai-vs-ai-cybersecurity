@@ -1,5 +1,7 @@
 # Step 25: Poisoned Memory, Tools and Models
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 25` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Attacks on AI workers don't only come through today's ticket. They come through what the worker remembers, the tools it trusts and the model it runs on. You plant a false policy note in memory, swap a tool's description after it was approved, stand up a look-alike MCP server, and poison a fine-tuning set for a small local model. Then you add the defences: provenance on memory, tools pinned by hash, an allow-list of servers, and signed, checked models and data.
 
 > 🏦 **Valmora's ask:** Farah's question after milestone 4 was "what if the worker learns something false, or a tool it trusts is swapped?" She wants the support worker's memory, tools and model to be as checked as the bank's code.
@@ -167,6 +169,14 @@ Use the work-checker skill on step-25-poisoned-memory-tools-and-models. Then run
 - An untrusted note can't change policy.
 - A changed tool is blocked until re-approved.
 - The look-alike server is refused; a tampered model file fails its check.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me how a false memory could reach the worker, and how I would trace it back. Then ask me how I notice that a tool has changed since I approved it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

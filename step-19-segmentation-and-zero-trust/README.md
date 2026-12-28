@@ -1,5 +1,7 @@
 # Step 19: Segmentation and Zero Trust
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 19` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You stop an attacker who is already inside from reaching the money. You turn the zones from step 3 into enforced firewall rules between them, then go further than a flat network allows: identity-aware access, where reaching the payments server depends on who you are and what device you're on, not just which network you sit in. Raider tries to move from a staff desktop to the payments server, and you make it fail.
 
 > 🏦 **Valmora's ask:** In the rival bank's robbery, the attackers got onto a staff desktop and walked straight to the payments server. Farah wants a network where getting one desktop gets you almost nothing.
@@ -166,6 +168,14 @@ Use the work-checker skill on step-19-segmentation-and-zero-trust. Then run ever
 - No path from a staff desktop to payments.
 - Every allowed flow has a business reason; the test matrix passes.
 - A cross-boundary attempt raises an alert.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Tell me that an attacker already has one staff laptop. Ask me where they can go next, one step at a time, and which rule stops them. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 30: The Inside Job
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 30` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Some of the most damaging breaches need help from inside, and the Bank of Khyber case is looking at that possibility too. You build the controls banks use against insiders: maker-checker, so no one staff member can change limits or move money alone; break-glass access for emergencies, fully audited; and alerts on admin actions. Then a staff account tries to change limits alone, and the controls stop and report it. Milestone 6 ends with your defence.
 
 > 🏦 **Valmora's ask:** Farah trusts her team, and she also knows trust isn't a control. She wants every powerful action to need two people, emergencies to leave a trail, and an alert the moment someone tries to act alone.
@@ -165,6 +167,14 @@ Use the work-checker skill on step-30-the-inside-job. Then run every test and ch
 - No one can make and check the same change.
 - Break-glass expires, alerts and creates a review.
 - The inside-job attempts are each stopped and become Sentinel cases.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play an employee with a good excuse for skipping the second approval. Ask me what I say, what the system does and who sees it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

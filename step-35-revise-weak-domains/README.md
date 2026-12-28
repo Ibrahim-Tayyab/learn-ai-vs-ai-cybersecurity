@@ -1,5 +1,7 @@
 # Step 35: Revise Your Weak Domains
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 35` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You revise the way an engineer does: by fixing things that break. For each weak domain from your baseline, your agent plants a fault in a throwaway copy of your own lab, and you diagnose it with AI closed. CCNA domains get timed drills; SecAI+ domains get scenario drills on Sentinel and the support worker. If you started networking from zero, this step is also where you add the extra CCNA revision CCNA usually needs.
 
 > 🏦 **Valmora's ask:** Farah's advice to every new engineer: "Don't reread your notes. Break something and fix it."
@@ -152,6 +154,14 @@ Use the work-checker skill on step-35-revise-weak-domains. Then run every test a
 - At least three drills per weak domain are logged.
 - The throwaway branches are deleted.
 - The second practice set is scored by your scorer.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Choose one of my weak objectives and have me teach it to you with an example from Valmora. Then ask me for a case where the opposite choice would be right. Don't open the mocks. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

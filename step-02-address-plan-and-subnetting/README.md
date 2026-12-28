@@ -1,5 +1,7 @@
 # Step 02: Address Plan and Subnetting at Exam Speed
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 02` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You design the addresses for a bank with a head office and forty branches, in IPv4 and IPv6, and keep the plan in NetBox as the single source of truth. Your agent drafts the plan and you find its mistake. Then you build speed: timed subnetting drills with AI closed, a subnet calculator in TypeScript checked against your own hand answers, and new drills your agent writes from the mistakes you made.
 
 > 🏦 **Valmora's ask:** Valmora is opening forty branches over three years. Farah wants one address plan that never has to be redone, where a glance at an address tells her the branch and the zone, and that her auditors can read.
@@ -155,6 +157,14 @@ Use the work-checker skill on step-02-address-plan-and-subnetting. Then run ever
 - Your calculator's tests pass, using your own hand answers.
 - No two prefixes in NetBox overlap.
 - Every branch summarises to one IPv4 route and one IPv6 /48.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Give me one branch at a time with a number of devices, and ask me for a subnet that fits. Then ask me why the plan has one source of truth. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

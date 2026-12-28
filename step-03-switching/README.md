@@ -1,5 +1,7 @@
 # Step 03: Switching
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 03` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You divide Valmora's network into zones at layer 2: VLANs for staff, servers, ATMs and guests, trunks between switches, spanning tree to stop loops, and links bundled for speed and failover. Your agent writes the configurations from your plan, with the IOS form beside each, and you prove what matters: a guest can't reach a server, and a loop doesn't take the bank down.
 
 > 🏦 **Valmora's ask:** Valmora's last network was flat: the guest Wi-Fi could reach the ATM controller. Farah wants zones that can't see each other, and switches that survive a cable plugged into the wrong port.
@@ -156,6 +158,14 @@ Use the work-checker skill on step-03-switching. Then run every test and check t
 - `tests/zones.sh`: every cross-zone cell blocked.
 - A loop is blocked within seconds; a rogue switch's port is shut down.
 - Pulling one bundled link loses at most a few pings.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what happens if somebody connects two switches with a second cable. Then ask me why a guest's laptop can't reach an ATM, and how I showed it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

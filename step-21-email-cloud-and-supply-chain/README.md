@@ -1,5 +1,7 @@
 # Step 21: Email, Cloud and Supply Chain
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 21` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You defend the three doors that don't look like the network: email, cloud accounts and the code supply chain. You set up SPF, DKIM and DMARC on the lab's own domain and build a tool that triages reported mail; you get secrets out of code and give cloud keys least privilege; and you scan dependencies and containers. You attack your own lab: a GoPhish campaign to made-up staff on the lab mail server, and planted secrets and vulnerable packages to find.
 
 > 🏦 **Valmora's ask:** Valmora's riskiest day isn't a network attack; it's a convincing email to a teller and a leaked key in a repo. Farah wants the bank's email hard to spoof, its secrets out of its code, and someone watching what it depends on.
@@ -180,6 +182,14 @@ Use the work-checker skill on step-21-email-cloud-and-supply-chain. Then run eve
 - Spoofed mail for the domain fails authentication; genuine mail passes.
 - The triage tool scores the labelled lures within your target.
 - A committed secret is blocked; a vulnerable dependency is found and fixed.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Give me one email at a time in words, never a working lure, and ask me whether it is safe and how I can tell. Then ask me what I do first when a key has leaked. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

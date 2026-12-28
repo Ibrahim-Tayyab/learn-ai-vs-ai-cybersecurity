@@ -1,5 +1,7 @@
 # Step 14: See Everything, Then Think Like an Attacker
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 14` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Every machine and router now sends its logs to Wazuh, and Sentinel goes live: a lab bridge carries the lab's real alerts out to the Sentinel you built in steps 9 to 12, which explains each one in plain words. Then you think like an attacker on paper: a threat model of Valmora using the two chains (the attacker's Recon, Get in, Stay in, Steal, and the defender's Prevent, Detect, Respond), with attack trees and top risks mapped to MITRE ATT&CK. Milestone 2 ends with your defence.
 
 > 🏦 **Valmora's ask:** Farah's rival bank was robbed through logins from thousands of addresses, and nobody saw the pattern because the logs were in forty places. She wants one place where everything is seen, a worker that reads it all night, and a ranked list of what to fix first.
@@ -184,6 +186,14 @@ Use the work-checker skill on step-14-see-everything-think-like-an-attacker. The
 - The bridge's Go tests pass, and Go and TypeScript agree on every signing example.
 - Nothing can connect into the bridge; Kali still can't reach the internet.
 - The cross-tenant suite still passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one attack path and walk it with me, one move at a time. Ask me at each move which log would show it and whether Sentinel would see it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 05: Routing Between Sites
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 05` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You join head office and the branches into one network. You start with static routes so you see exactly what a routing table is, then move to OSPF, which learns the routes itself. You add gateway redundancy so a branch survives losing a router, and a backup path that takes over when a link drops. Your agent proposes the design; you break a link and watch the network heal.
 
 > 🏦 **Valmora's ask:** When a branch's link to head office went down last year, its tellers sat idle for four hours. Farah wants every branch to find another path on its own, in seconds, and to know why each packet goes the way it does.
@@ -149,6 +151,14 @@ Use the work-checker skill on step-05-routing-between-sites. Then run every test
 - Every site reaches every other site.
 - HQ sees each branch as one summary route.
 - A link failure and a router failure each lose only a few seconds of pings.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Give me one destination at a time and ask me which route the router chooses, and why. Then ask me what happens in the first seconds after a link fails. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

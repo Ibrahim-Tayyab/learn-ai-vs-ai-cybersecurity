@@ -1,5 +1,7 @@
 # Step 11: Companies, People and Records
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 11` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Sentinel becomes a product that serves companies. People sign in with Better Auth and belong to a company with a role (analyst, approver or CISO). Cases and an audit trail live in Neon, with row-level security forced on every table so one company can never see another's. Valmora and a test company become the first two tenants, and a cross-tenant test suite starts that runs in every step from now on.
 
 > 🏦 **Valmora's ask:** If Sentinel works, Farah's friends at other banks will want it. But a bank's alerts are among its most secret data. She needs proof, run on every change, that no other company can ever see Valmora's cases.
@@ -158,6 +160,14 @@ Use the work-checker skill on step-11-companies-people-and-records. Then run eve
 - The cross-tenant suite passes: no read, count, guess or comment crosses companies.
 - Role tests pass; every call writes an audit row; audit rows can't be changed.
 - The architecture check passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play an analyst from another company, then an analyst who wants to approve their own case. Ask me each time what stops you. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

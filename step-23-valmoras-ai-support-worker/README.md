@@ -1,5 +1,7 @@
 # Step 23: Valmora's AI Support Worker
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 23` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You build the thing milestone 5 will attack: Valmora's AI support worker. It has an MCP server for accounts and payees and runs on the same Pi Durable harness as Sentinel, and it proposes refunds and payee changes for a person to approve. Then you look at it the way an attacker would: list everything it can reach, every tool it can call, and every piece of text it reads that someone outside the bank could write.
 
 > 🏦 **Valmora's ask:** Valmora's customers want answers at 11 p.m. Farah has approved a pilot AI support worker, on one condition: before it talks to a single customer, you show her everything it can touch and everyone who can talk to it.
@@ -154,6 +156,14 @@ Use the work-checker skill on step-23-valmoras-ai-support-worker. Then run every
 - No tool changes an account, payee or payment.
 - Every proposal needs an approval and is audited.
 - The cross-tenant suite passes for the support worker too.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the support worker may propose and what it may do. Then ask me which text it reads that a stranger could have written. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

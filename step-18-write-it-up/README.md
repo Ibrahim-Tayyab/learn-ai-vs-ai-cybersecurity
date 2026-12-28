@@ -1,5 +1,7 @@
 # Step 18: Write It Up
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 18` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 A test nobody can read is worth nothing. You turn milestone 3's findings into a professional penetration-test report and a responsible-disclosure letter: an executive summary a board can act on, findings with evidence and severity, clear fixes, and a retest of every one. This is the deliverable an FDE hands a client, and milestone 3 ends with your defence of it.
 
 > 🏦 **Valmora's ask:** Farah has to take your findings to the board and to the regulator. She needs a report that a non-technical director understands in the first page and a fixer can act on in the rest, with proof that what you reported is really fixed.
@@ -157,6 +159,14 @@ Use the work-checker skill on step-18-write-it-up. Then run every test and check
 - Every finding in the report links to real evidence in the fork.
 - Every finding is marked closed (with a retest) or open (with a reason).
 - The report reads clearly to both a board and an engineer (checked in your defence).
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play Valmora's director, who has two minutes. Ask me what I found, what it could cost the bank and what to do on Monday. Stop me when I use a word that you wouldn't know. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

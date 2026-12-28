@@ -1,5 +1,7 @@
 # Step 34: Know the Exams
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 34` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You learn the three exams the way you learned Valmora's network: by mapping them. You read PCCD-F's guide and the official CCNA v2.0 exam topics and SecAI+ objectives, map every domain to the steps and files in your own fork, and find where your evidence is thin. You build a small TypeScript scorer that marks your practice answers by paper and domain, and you sit a first timed practice set to see where you stand.
 
 > 🏦 **Valmora's ask:** Farah will sponsor your CCNA and SecAI+ exams, but only once you've passed Panaversity's PCCD-F first. She wants a plan, not a hope.
@@ -133,6 +135,14 @@ Use the work-checker skill on step-34-know-the-exams. Then run every test and ch
 
 - The scorer's tests pass.
 - The baseline covers both papers in their weights.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what makes one option the best when two look right. Then ask me which domain was my weakest, and which work of mine belongs to it. Don't open the mocks. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

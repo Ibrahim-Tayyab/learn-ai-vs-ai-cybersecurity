@@ -1,5 +1,7 @@
 # Step 10: Sentinel's MCP Server
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 10` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Sentinel gets hands. You build its first tools (read alerts, look up an asset, explain an alert) on a remote MCP server inside the same Worker, test them in MCP Inspector, then connect Sentinel to two AI clients. Tool names and descriptions are written as prompts, because the model reads them. And you attack it straight away: a caller who isn't signed in must get nothing at all.
 
 > 🏦 **Valmora's ask:** Farah's analysts live in chat. She wants them to ask "what is this alert and should I worry?" in the AI app they already use and get an answer built from Valmora's own data, through tools that can't do anything they shouldn't.
@@ -155,6 +157,14 @@ Use the work-checker skill on step-10-sentinels-mcp-server. Then run every test 
 - Every tool refuses no key, a wrong key and an expired key.
 - Tools return structured results within their limits.
 - Both of your clients use the tools correctly.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what each tool may do, and how the model knows. Then play a caller who isn't signed in, and ask me what you get. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

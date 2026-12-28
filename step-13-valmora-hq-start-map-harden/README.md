@@ -1,5 +1,7 @@
 # Step 13: Valmora HQ: Start It, Map It, Harden It
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 13` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Now the bank gets its servers. You start the ready-made Valmora HQ lab (a Samba directory, file, web and mail servers, Linux staff desktops and the Kali machine), map every machine and every door into it, and harden it: Linux baselines, least privilege, multi-factor sign-in for admins and a patch plan. Your first attack is the oldest one there is: a default password, which you find and then remove.
 
 > 🏦 **Valmora's ask:** Farah inherited servers nobody has a list of. Before any testing, she wants to know what Valmora owns, what each machine exposes, and that the obvious doors are shut.
@@ -159,6 +161,14 @@ Use the work-checker skill on step-13-valmora-hq-start-map-harden. Then run ever
 - No default password works on any lab service (`tests/default-passwords.sh`).
 - Lynis scores are higher after hardening.
 - Admin SSH needs a key and a second factor.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me for the three machines an attacker would want most, and why. Then ask me what I hardened, and what I broke while I did it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

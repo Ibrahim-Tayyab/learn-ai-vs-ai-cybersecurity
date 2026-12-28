@@ -1,5 +1,7 @@
 # Step 08: Troubleshoot the Whole Network
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 08` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Milestone 1 ends the way CCNA and real jobs do: with a broken network and a clock. Your agent plants faults across switching, routing, services and security; you find and fix them with a written, layer-by-layer method and AI closed, naming every command while your agent only runs it. Then you compare your diagnosis with your agent's, and you defend the milestone.
 
 > 🏦 **Valmora's ask:** Before Farah trusts the network to the security work, she wants proof that you can fix it at 2 a.m. without help: five faults, one hour, and an explanation of each that her team could follow.
@@ -142,6 +144,14 @@ Use the work-checker skill on step-08-troubleshoot-the-whole-network. Then run e
 
 - All five faults fixed and proven inside the hour (or the overrun recorded honestly).
 - The lab's full checks pass after your fixes: `tests/zones.sh`, OSPF neighbours, services and the VPN.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one fault from the drill and ask me for the symptom, the cause, the fix and the proof. Then ask me where I lost time, and what I would look at first next time. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

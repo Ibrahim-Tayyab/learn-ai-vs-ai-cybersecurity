@@ -1,5 +1,7 @@
 # Step 01: How Networks Work, and Cisco IOS
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 01` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You learn the network the way an engineer does: by watching it. Your agent captures traffic in Valmora's lab and explains each packet, layer by layer, and you check every claim against the bytes. Then you set up the lab's routers from a blank state: a name, a banner, local users, saved configuration and management over SSH only, with the Cisco IOS form of every line beside it. The step ends with AI closed: you name every command to set up a blank router, and your agent only runs them.
 
 > 🏦 **Valmora's ask:** Farah's first question to any engineer is simple: "When a customer opens our app, what actually crosses the wire?" She wants you able to answer it from a capture, not from memory, and every router managed over an encrypted line from day one.
@@ -155,6 +157,14 @@ Use the work-checker skill on step-01-how-networks-work-and-cisco-ios. Then run 
 - Every router: SSH with a named user works, Telnet is refused, no default password exists.
 - The configuration is identical before and after a restart.
 - The AI-closed setup of branch 3 works first time or is fixed by you.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me to tell the story of one message from my capture, layer by layer. Then ask me what an attacker on the same network could read, and why we manage routers only over SSH. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

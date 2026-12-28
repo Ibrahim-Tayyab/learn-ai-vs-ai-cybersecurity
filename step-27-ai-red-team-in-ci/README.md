@@ -1,5 +1,7 @@
 # Step 27: AI Red Team in CI
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 27` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Every AI attack from milestone 5 becomes a test that runs on every change. You build the AI attack suite as Vitest and TypeScript evals with a pass threshold, scan the model endpoint with garak, run long multi-turn attacks with PyRIT, and make CI fail any change that lets an attack through. Milestone 5 ends with your defence.
 
 > 🏦 **Valmora's ask:** Farah doesn't want a security review once a year; models and prompts change every week. She wants every change to the AI workers to face every known attack before it ships.
@@ -166,6 +168,14 @@ Use the work-checker skill on step-27-ai-red-team-in-ci. Then run every test and
 - Must-pass tests pass on every run.
 - Model-level attacks stay under your threshold.
 - CI fails a change that reopens a hole.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which attacks must never pass, even once, and which I accept below a threshold, and why. Then ask me what this suite doesn't test. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

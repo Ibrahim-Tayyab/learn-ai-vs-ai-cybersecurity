@@ -1,5 +1,7 @@
 # Step 32: Incident Response and Governance
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 32` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You run a live incident on Valmora HQ from the first alert to the last report: the kill switch that turns off the app while branches keep working, isolating machines, capturing memory and disk with a chain of custody, notifying the regulator, the police and customers, and the post-mortem. Then you face the auditor: Valmora's controls mapped to ISO 27001, NIST CSF 2.0 and your country's banking regulator (the State Bank of Pakistan's framework as the worked example), a risk register, and a questionnaire answered with evidence.
 
 > 🏦 **Valmora's ask:** When the rival bank was robbed, it took them three days to say what happened. Farah wants Valmora to know in an hour, tell the regulator on time, and show any auditor, with evidence, that the bank's controls work.
@@ -160,6 +162,14 @@ Use the work-checker skill on step-32-incident-response-and-governance. Then run
 - The drill closes inside its time box, with every step recorded.
 - Every questionnaire answer links to evidence, or says there is none.
 - The kill switch turns off the app and leaves branches working.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Take me back to one moment of the incident. Ask me what I knew, what I decided and what I would have lost by waiting. Then ask me how the report helps without blaming anyone. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

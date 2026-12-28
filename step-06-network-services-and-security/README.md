@@ -1,5 +1,7 @@
 # Step 06: Network Services and Security Basics
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 06` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You give Valmora the services every network quietly depends on (DHCP, DNS, NAT, time, SNMP, syslog and QoS for voice) and the basic security that guards them: access lists, device hardening and VPNs from branches to head office. Your agent plants a fault and you name the cause before it does; your agent reviews your access lists for holes, and you test each one.
 
 > 🏦 **Valmora's ask:** Farah's auditors found branch routers sending logs nowhere, clocks ten minutes apart, and an access list that allowed "any any" at the bottom. She wants the services that make logs trustworthy, and traffic between sites encrypted.
@@ -166,6 +168,14 @@ Use the work-checker skill on step-06-network-services-and-security. Then run ev
 - `tests/zones.sh`: every allow and deny rule passes.
 - Every router's clock agrees within a second and its logs arrive.
 - The WAN capture shows only encrypted traffic between sites.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what users would notice first if DNS, DHCP or the clock failed, one at a time. Then ask me what the last line of an access list does when nobody wrote it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

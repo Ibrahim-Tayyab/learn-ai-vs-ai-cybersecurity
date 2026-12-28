@@ -1,5 +1,7 @@
 # Step 04: Wireless and Network Access
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 04` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You control who gets onto Valmora's network at all. In the lab, staff sign in to the wired network through 802.1X against a RADIUS server, and port security limits what can plug in. For the branches' Wi-Fi, you write a reviewed design: WPA3, lightweight access points under a wireless LAN controller, one WLAN per zone, and the right AP modes and roaming. Your agent designs the Wi-Fi and you check every WLAN against the zones of step 3.
 
 > 🏦 **Valmora's ask:** A contractor once plugged a laptop into a branch wall socket and got the staff network. Farah wants the network to ask who you are before it lets you in, and branch Wi-Fi where a guest can never reach a teller.
@@ -149,6 +151,14 @@ Use the work-checker skill on step-04-wireless-and-network-access. Then run ever
 - A signed-in staff desktop reaches the staff VLAN; an unsigned one doesn't.
 - A second MAC on an ATM port shuts it.
 - Every WLAN in `wifi-design.md` maps to the right zone, checked by you.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Tell me that a visitor has plugged a laptop into a meeting-room socket. Ask me what the network does, step by step. Then ask me why a shared Wi-Fi password isn't enough for staff. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

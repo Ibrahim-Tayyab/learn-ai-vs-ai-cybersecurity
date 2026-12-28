@@ -1,5 +1,7 @@
 # Step 09: TypeScript, Zod and Your First Worker
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 09` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You learn just enough TypeScript to build a security worker, and you learn it on security data. Real alert and log formats (Suricata's EVE JSON, a syslog line, a Wazuh finding) become Zod schemas that reject anything malformed or hostile before it goes further. Then you put the parser behind your first Cloudflare Worker, deploy it with the Cloudflare CLI and test it with Vitest in the Workers runtime.
 
 > 🏦 **Valmora's ask:** Farah's last vendor's tool crashed when a log line had an emoji in it, and nobody noticed for a week. She wants every piece of security data checked at the door: what is malformed or hostile is refused and counted, never passed on.
@@ -156,6 +158,14 @@ Use the work-checker skill on step-09-typescript-zod-and-your-first-worker. Then
 - `npm test`: real samples pass, every hostile sample is refused with a reason.
 - `npm run typecheck` passes with strict mode.
 - The deployed Worker refuses a hostile sample over the internet.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Give me one strange alert at a time and ask me what my code does with it. Then ask me why "fail closed" matters more here than in a shopping app. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

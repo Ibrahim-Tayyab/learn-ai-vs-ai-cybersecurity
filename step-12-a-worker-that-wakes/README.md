@@ -1,5 +1,7 @@
 # Step 12: A Worker That Wakes
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 12` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Sentinel stops being something you ask and becomes something that watches. Alerts arrive on a queue and wake it; a watch desk per company keeps its open cases and limits; a sweep every 15 minutes looks for what no single alert shows; and a Pi Durable harness runs each investigation so it survives a crash. You give it a recorded day of alerts, and it explains and files them as cases. You also choose its model.
 
 > 🏦 **Valmora's ask:** Farah's team goes home at six. She wants something that reads every alert all night, files what matters, and wakes a person only when it should.
@@ -164,6 +166,14 @@ Use the work-checker skill on step-12-a-worker-that-wakes. Then run every test a
 - A killed run resumes and finishes.
 - The cross-tenant suite still passes with the queue and the watch desk.
 - The stack checkpoint: a case filed from a recorded alert, tools refuse an unsigned caller, cross-tenant suite passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what happens when the same alert arrives twice, and when the worker stops in the middle of a case. Then ask me what wakes Sentinel when nothing arrives. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

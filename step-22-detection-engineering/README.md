@@ -1,5 +1,7 @@
 # Step 22: Detection Engineering
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 22` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You turn defence into something measured. You write detection rules and network intrusion detection, test them by replaying milestone 3's attacks, and hold yourself to a false-alarm budget. Then you put the thesis to the test: Sentinel is benchmarked against rules alone on the same data, and you report where each wins. The step's hard lesson is alert fatigue: in one test a scan raised more than 1,900 alerts before a rule was tuned, and one after. Milestone 4 ends with your defence.
 
 > 🏦 **Valmora's ask:** Farah's team drowns in alerts and still misses the real one. She wants detections that catch the attacks that matter, few enough false alarms that people still read them, and an honest answer to whether the AI defender beats plain rules.
@@ -178,6 +180,14 @@ Use the work-checker skill on step-22-detection-engineering. Then run every test
 - Every milestone-3 attack is caught on replay.
 - The tuned rule stays within the false-alarm budget and keeps the true catch.
 - The benchmark reports both systems' numbers on the same data.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one of my detection rules. Ask me what it catches, what it misses and how many false alarms it costs. Then ask me what my baseline without AI could already do. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

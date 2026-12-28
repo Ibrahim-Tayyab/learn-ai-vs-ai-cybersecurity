@@ -1,5 +1,7 @@
 # Step 07: AI and the Network as Code
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 07` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You stop changing the network by hand. Every configuration now lives in Git, is generated from NetBox through its API, is checked before it is applied, and rolls back if it fails. Your agent reads the network through the NetBox MCP server and proposes each change as a pull request in your fork, and a check proves the change before you approve it. This is how AI and network operations meet: AI proposes, checks prove, a person decides.
 
 > 🏦 **Valmora's ask:** Farah's team made 300 changes last year by hand and can't say who made half of them. She wants every change written down, checked by a machine, approved by a person and reversible in one step.
@@ -164,6 +166,14 @@ Use the work-checker skill on step-07-the-network-as-code. Then run every test a
 - The generator's output matches the working configs.
 - Every intent check passes on the current network, and the guest-printing change fails.
 - A broken change rolls back automatically.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what I check before a change reaches the network, and what no check can tell me. Then ask me what I let the AI do here, and where I decide. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

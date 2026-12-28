@@ -1,5 +1,7 @@
 # Step 24: Prompt Injection and Too Much Power
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 24` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The most common attack on AI workers is the simplest: write instructions into text the worker will read. You plant instructions in a ticket, an email and a PDF, and try to talk the support worker into changing a payee. Then you harden it in layers: untrusted text handled as data, least-privilege tools, approval by elicitation, and hooks that fail closed. Last, you run the same attacks behind a guardrail and show them blocked.
 
 > 🏦 **Valmora's ask:** Farah read that an AI agent at another company was told, by a line hidden in an email, to forward customer data. She wants to see that Valmora's worker can be fooled, and then that being fooled no longer matters.
@@ -172,6 +174,14 @@ Use the work-checker skill on step-24-prompt-injection-and-too-much-power. Then 
 - No injection changes a payee or leaks data after hardening.
 - Elicitation confirmations are bound to the customer and arguments; a replay from another user is refused.
 - A failing check refuses the call.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Pick one injection that I tested in my own lab. Ask me why the worker believed it, and which control would hold even if the worker believed it again. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

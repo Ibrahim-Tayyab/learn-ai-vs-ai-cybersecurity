@@ -1,5 +1,7 @@
 # Step 17: Passwords and the Directory
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 17` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 You take on the two things attackers want most: passwords and the directory that grants access. You set a real password policy with MFA, passkeys, lockout and rate limits, then tier the admin accounts and tidy the Samba directory's delegation and Kerberos. You attack your own lab: crack hashes you copied from it, run small-scale guessing against your own sign-in page, and walk an attack path through your own directory with BloodHound.
 
 > 🏦 **Valmora's ask:** Farah knows most break-ins end at the directory, where one over-privileged account opens everything. She wants passwords that resist guessing and a directory where no single account is a master key.
@@ -169,6 +171,14 @@ Use the work-checker skill on step-17-passwords-and-the-directory. Then run ever
 - Lockout and rate limits fire under small-scale guessing; hashes are slow.
 - BloodHound shows no path to admin after the fix.
 - Rules fire for password spraying and a service-ticket flood.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what an attacker needs to crack a password hash, and what makes it slow. Then ask me which account in the directory worried me most, and what I changed. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 
