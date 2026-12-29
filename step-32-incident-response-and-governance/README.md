@@ -173,122 +173,176 @@ Be my teacher for this step. Take me back to one moment of the incident. Ask me 
 
 ## Practice questions
 
-> 📝 Ten scenario questions in the SecAI+ style, tagged with the PCCD-F paper and domain they practise. They aren't graded and add nothing to the submission checklist. Answer each on your own first, with AI closed, then check the answers at the end, or ask the [practice-questions skill](../docs/practice-questions.md) to ask them one at a time.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-vs-ai-cybersecurity/practice/step-32.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** During an incident, why capture a machine's memory before shutting it down?
+> 📝 Ten scenario questions in the SecAI+ style, tagged with the PCCD-F paper and domain they practise. The first four are on a shared case: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. They aren't graded and add nothing to the submission checklist. Answer each on your own first, with AI closed, on the practice page above, or let the [practice-questions skill](../docs/practice-questions.md) ask them one at a time. They were renewed on 30 December 2026, so if you answered them before that day, answer them again.
 
-- A. Shutting down is never allowed.
-- B. Memory holds evidence (processes, keys, connections) that a shutdown destroys.
-- C. Memory is faster to copy than disk.
-- D. The regulator requires memory only.
+#### Case 1: Ski passes after midnight
 
-*Choose one.*
+> Firnwald Lifts, near Schladming, sells ski passes in a web shop and at six desks. The shop sells for 200 euros an hour at night, and for 9,000 euros an hour from 07:00.
+>
+> The shop's server holds names and email addresses. Card numbers stay with a card service, and the shop never sees them. One switch closes only the shop. The server room has a battery for 30 minutes.
+>
+> At 02:00 on Saturday, an AI worker reports that somebody is inside the shop's server. The firewall's log shows that a file, customers.csv, left it for an address abroad at 01:55.
+>
+> **Constraints**
+>
+> 1. The lead on duty may close the shop alone when the closure will cost less than 5,000 euros in all. Above that, the sales director decides, and always answers within 15 minutes.
+> 2. A full copy of a server's memory takes 40 minutes, and is useless if it breaks off. A list of running programs and open connections takes 3 minutes. The disk keeps its data without power.
+> 3. The card service must hear about a break-in within 24 hours after a person at Firnwald has confirmed that customer data was read.
 
-**2.** What is a chain of custody?
+**1.** The AI worker proposes to close the shop. The lead expects that it must stay shut from 02:00 to 08:00. What should the lead do first? *Choose one.*
 
-- A. A list of attackers.
-- B. The order of firewall rules.
-- C. A record of who handled evidence, when and how.
-- D. The approval chain for payments, showing who signed off each transfer and when.
+- **A.** Close the shop, and then tell the director
+- **B.** Accept the proposal, and log who agreed
+- **C.** Call the director, and act on the answer
+- **D.** Watch the server until the director is at work
 
-*Choose one.*
+**2.** At 02:20, the power in the server room fails. The AI worker lists four next steps for the shop's server. Which one should the lead approve first? *Choose one.*
 
-**3.** Valmora's app is being attacked; branches are fine. What does the kill switch do?
+- **A.** The full copy of the server's memory
+- **B.** The full copy of the server's disk
+- **C.** A clean shutdown of the server
+- **D.** The list of programs and connections
 
-- A. Shuts down the whole bank.
-- B. Deletes the app's data.
-- C. Blocks all customers' cards until the incident is over and every card is reissued.
-- D. Turns off the app and internet banking while branches and ATMs keep running.
+**3.** In the morning, the AI worker writes: "The card data of 3,100 customers was stolen." It names this evidence:
 
-*Choose one.*
+```text
+01:52  shop server  query on table customers, 3,100 rows returned
+01:53  shop server  the rows saved as customers.csv
+```
 
-**4.** What makes a post-mortem blameless?
+What should the report say, with all that is known? *Choose one.*
 
-- A. It names no causes at all, so the report can be published without upsetting anyone.
-- B. It looks for causes in systems and processes, not in individuals.
-- C. It is written by the attacker.
-- D. It hides mistakes.
+- **A.** A query ran, but no customer data was read
+- **B.** Names and emails were read and copied out
+- **C.** Names and emails were read; copying is not known
+- **D.** Card numbers were read; copying is not known
 
-*Choose one.*
+**4.** The query ran at 01:52. The AI worker reports a theft at 02:05. The lead checks the logs, and at 05:40 agrees that customer data was read. The director reads the lead's report at 09:00. Until when on Sunday may Firnwald inform the card service? *Choose one.*
 
-**5.** Which framework organises security into Govern, Identify, Protect, Detect, Respond and Recover?
+- **A.** 09:00
+- **B.** 02:05
+- **C.** 01:52
+- **D.** 05:40
 
-- A. ISO/IEC 42001
-- B. MITRE ATT&CK
-- C. CVSS 4.0
-- D. NIST CSF 2.0
+#### Single questions
 
-*Choose one.*
+**5.** A pharmacy wholesaler in Linz belongs to a group that shares signs of attacks. Every member blocks a shared entry at once, for 90 days. After an attack, the AI worker prepares four entries:
 
-**6.** An auditor asks whether admin access is reviewed. What is the best answer?
+```text
+a  198.51.100.20         sent the bad file; also serves 4,000 other sites
+b  invoice-lnz.example   made two days before the attack, seen only in it
+c  10.4.8.15             the first PC that was infected
+d  203.0.113.77          test scanner of the wholesaler's own hired testers
+```
 
-- A. Yes, with a link to the review records as evidence.
-- B. Yes, we always do that.
-- C. The policy says so.
-- D. Our staff are trusted.
+Which entries should go out to the group? *Choose one.*
 
-*Choose one.*
+- **A.** a and b
+- **B.** Only b
+- **C.** b and d
+- **D.** a, b and c
 
-**7.** What is a risk register?
+**6.** An airline office in Casablanca is asked by its auditor: "Did you check admin rights in 2026 as often as your policy asked?" The files show:
 
-- A. A list of employees.
-- B. A log of every firewall change, with who made it, when and the ticket behind it.
-- C. A list of risks with their likelihood, impact, owner and treatment.
-- D. A register of insurance policies.
+```text
+Policy v1   until 30 June 2026     once in every quarter
+Policy v2   from 1 July 2026       once in every half-year
+Check 1     14 February 2026       signed by the finance lead
+Check 2     11 May 2026            signed by the finance lead
+Check 3     9 November 2026        signed by the finance lead
+```
 
-*Choose one.*
+What should the office answer? *Choose one.*
 
-**8.** Why are regulator notifications drafted in advance in the runbook?
+- **A.** Yes, after a late check for the summer
+- **B.** No, since the third quarter has no check
+- **C.** Yes, with the three checks and both policies
+- **D.** Yes, with the three checks and policy v2
 
-- A. Deadlines are short, and a template avoids mistakes under pressure.
-- B. Regulators require identical text.
-- C. So they can be sent quickly before any facts are known, and corrected later if needed.
-- D. To avoid telling the regulator.
+**7.** A tile maker in Fez keeps its mail with a cloud provider. The staff also open it from home. Samira was in the office all day. The AI worker must propose the next step from this record:
 
-*Choose one.*
+```text
+09:58  mail   Samira's mailbox: session opened from 203.0.113.50 (abroad)
+10:02  PC-7   bad program found (Samira's PC)
+10:05  PC-7   cut off from the office network
+10:26  mail   Samira's password changed
+10:41  mail   900 messages read, in the session of 09:58
+```
 
-**9.** What is MISP used for?
+Which step stops the reading? *Choose one.*
 
-- A. Scanning ports.
-- B. Sharing threat intelligence, such as indicators of compromise.
-- C. Cracking passwords.
-- D. Encrypting disks across member organisations so stolen data can't be read.
+- **A.** End every open session of the mailbox
+- **B.** Take PC-7 off the network once again
+- **C.** Change the mailbox password once more
+- **D.** Block 203.0.113.50 at the office firewall
 
-*Choose one.*
+**8.** A ferry company in Kagoshima wants every attack contained within 60 minutes. Two managers must agree before a machine is cut off. The review of the last three attacks shows, in minutes after the alert:
 
-**10.** In incident response, what does eradication mean?
+```text
+            opened by    first manager   second manager   machine
+            an analyst   agrees          agrees           cut off
+attack 1        4             11               96            101
+attack 2        6             15               81             84
+attack 3        3              9               88             92
+```
 
-- A. Deleting all the logs from the affected servers so the attacker's tools are gone.
-- B. Turning off monitoring.
-- C. Removing the attacker's access and tools from the environment.
-- D. Firing the analyst.
+Which change should the review propose? *Choose one.*
 
-*Choose one.*
+- **A.** Prepare a button that cuts a machine off
+- **B.** Name a deputy for each of the managers
+- **C.** Let the AI worker raise its alerts earlier
+- **D.** Put a second analyst on every shift
+
+**9.** A port in Tangier holds copies of an attacked server's disk. The server itself was built new at 12:30. The record shows:
+
+```text
+09:10  copy A from the server's disk    hash 7c1e   put in the safe
+09:40  copy B made from A               hash 7c1e
+10:30  copy C made from B               hash 7c1e   put in a drawer, signed
+11:00  the AI tool reads B, and writes its notes on it
+13:30  check: A hash 91aa (disk damaged), B hash 44d0, C hash 7c1e
+```
+
+The police ask for a copy of the evidence. From what should it be made? *Choose one.*
+
+- **A.** From copy C
+- **B.** From copy A
+- **C.** From copy B
+- **D.** From the server
+
+**10.** A software house in Vienna runs a booking system for 30 dental clinics. The patients are the clinics' patients, and the house works only on the clinics' orders. A stranger has read the bookings of four clinics. Under the GDPR, whom must the house inform without undue delay? *Choose one.*
+
+- **A.** The four clinics
+- **B.** All of the 30 clinics
+- **C.** The four clinics' patients
+- **D.** The data authority
 
 ### Answers
 
 <details>
 <summary>Show the answers</summary>
 
-1. **B.** Volatile evidence goes first. A is wrong: shutdown can be right after capture. C is wrong: speed isn't the reason. D is wrong: not the reason. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* Read: [Velociraptor documentation](https://docs.velociraptor.app/).
+**1. C.** Five hours at 200 euros and one hour at 9,000 make 10,000 euros. That is over the lead's limit, and the director can be reached in minutes (constraint 1). (A) is right when the whole closure stays under 5,000 euros. The hour from 07:00 alone costs more than that. (B) treats a proposal as a decision. The lead's own limit still holds, whoever proposed the step. (D) leaves the intruder inside for hours, although the director answers the phone at night too. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* *Read:* [Instructions](#instructions)
 
-2. **C.** It keeps evidence usable in court or review. A is wrong: unrelated. B is wrong: unrelated. D is wrong: that's maker-checker. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* Read: [NIST SP 800-61r3: incident response](https://csrc.nist.gov/pubs/sp/800/61/r3/final).
+**2. D.** The full copy needs 40 minutes, and the battery ends after 30. The short list still saves a useful part of what is in the memory (constraint 2). (A) is the usual first step, and gives more. Here it breaks off after 30 minutes, and nothing usable is left. (B) saves what the power cut can't harm. The memory would be lost in the meantime. (C) keeps the disk safe, but everything in the memory is gone. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* *Read:* [Key concepts](#key-concepts)
 
-3. **D.** Contain the attacked service, keep the rest working. A is wrong: too broad. B is wrong: destroys evidence. C is wrong: unnecessary harm. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* Read: [Times of Islamabad: Bank of Khyber hit by AI-driven cyberattack (18 Dec 2026)](https://timesofislamabad.com/18-12-2026/bank-of-khyber-hit-by-ai-driven-cyberattack-over-160-million-rupees-stolen/).
+**3. B.** The query returned the customers' rows, and the shop holds only names and email addresses. The firewall's log shows the same file on its way out two minutes later. (A) takes the query for a try that failed. The first line shows that the rows were returned. (C) is right when only the server's own lines are known. The firewall's log adds what happened to the file. (D) repeats the AI worker's mistake. The shop never has the card numbers. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* *Read:* [Reading the wave: confirmed, claimed, and misframed: How to read each line](../docs/reading-the-wave.md#how-to-read-each-line)
 
-4. **B.** Blame hides truth; systems can be fixed. A is wrong: causes are the point. C is wrong: no. D is wrong: the opposite. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* Read: [Chapter 11: When the Worker Goes Wrong](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/).
+**4. D.** The time runs from the moment when a person at Firnwald has confirmed the reading (constraint 3). The lead did that at 05:40. (A) starts with the director. The constraint asks for a person at Firnwald, and the lead was the first. (B) starts with the AI worker's alert. The AI worker is not a person at Firnwald. (C) starts with the event itself, before anybody at Firnwald knew of it. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* *Read:* [Instructions](#instructions)
 
-5. **D.** CSF 2.0 added Govern to the five earlier functions. A is wrong: that's AI management. B is wrong: that's attacker techniques. C is wrong: that's severity scoring. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* Read: [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework).
+**5. B.** The members block every entry at once. Only b belongs to the attacker and to nobody else. (A) adds an address that did take part in the attack. But blocking it would cut the members off from 4,000 other sites. (C) adds the wholesaler's own testers, who did nothing to the other members. (D) adds the shared address, and an internal address that means nothing in another network. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* *Read:* [NIST SP 800-150: Guide to Cyber Threat Information Sharing](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-150.pdf)
 
-6. **A.** Answers need evidence, not assertions. B is wrong: an assertion isn't evidence. C is wrong: a policy isn't proof it happens. D is wrong: trust isn't a control. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* Read: [ISO/IEC 27001](https://www.iso.org/standard/27001).
+**6. C.** Version 1 asked for a check in each of the first two quarters, and version 2 for one after June. All three exist, and the auditor needs both versions to see that. (A) adds a check that no policy asked for. The one in November covers the whole half-year. (B) applies v1 to the summer, when it was no longer in force. (D) has the right answer, but v2 alone doesn't show which rule held in February and May. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* *Read:* [Key concepts](#key-concepts)
 
-7. **C.** It's how risk is tracked and owned. A is wrong: unrelated. B is wrong: that's a change log. D is wrong: insurance is one treatment, not the register. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* Read: [ISO/IEC 27001](https://www.iso.org/standard/27001).
+**7. A.** The messages were read in a session that was opened before the password changed. A new password doesn't close it. (B) is already done at 10:05, and the reading went on after that. (C) is right when somebody signs in with the new password. Nobody did: the old session went on. (D) doesn't touch this traffic. It runs from outside to the cloud provider, and never passes the office. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* *Read:* [Key concepts](#key-concepts)
 
-8. **A.** Preparation meets deadlines accurately. B is wrong: not identical; prepared. C is wrong: facts are filled in. D is wrong: the opposite. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* Read: [State Bank of Pakistan: Enterprise Technology Governance and Risk Management Framework](https://www.sbp.org.pk/bprd/2017/C5.htm).
+**8. B.** More than an hour passes each time between the first and the second yes. All the other parts take less than ten minutes. (A) saves at most the last three to five minutes. (C) is right when the attack is seen late. The time here is lost after the alert. (D) is right when alerts lie unread. Here an analyst opens each one within six minutes. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* *Read:* [Key concepts](#key-concepts)
 
-9. **B.** Intelligence sharing between defenders. A is wrong: that's nmap. C is wrong: that's hashcat. D is wrong: unrelated. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* Read: [MISP documentation](https://www.misp-project.org/documentation/).
+**9. A.** C still has the hash of the first copy, so its content is unchanged. Its place and signature are in the record too. (B) is the usual choice, since it came first and lay in the safe. But its hash has changed, so its content is no longer the same. (C) holds the AI tool's notes, and its hash has changed. (D) was built new at 12:30, so the traces of the attack are gone. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* *Read:* [Key concepts](#key-concepts)
 
-10. **C.** After containment comes removal, then recovery. A is wrong: destroys evidence. B is wrong: the opposite. D is wrong: blame, not eradication. *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* Read: [NIST SP 800-61r3: incident response](https://csrc.nist.gov/pubs/sp/800/61/r3/final).
+**10. A.** The house handles the data for the clinics, so it is their processor. It must inform them, and each clinic then decides about the authority and the patients. (B) goes beyond this duty. The data of the other 26 clinics wasn't read. (C) can be a clinic's duty when the risk is high. The house has no order to write to them. (D) is the duty of the one who decides on the data, usually within 72 hours. Here that is each clinic. *PCCD-F Paper S, Domain 4 (SecAI+ 4: AI governance, risk and compliance).* *Read:* [EDPB guide for small business: data breaches](https://www.edpb.europa.eu/sme-data-protection-guide/data-breaches_en)
 
 </details>
 

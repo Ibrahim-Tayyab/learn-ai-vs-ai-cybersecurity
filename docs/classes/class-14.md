@@ -54,7 +54,7 @@
 
 > 🏦 **Valmora's ask:** Farah wants to sleep. She wants Sentinel to handle the first hour of anything that happens at night, wake a person only for what needs one, and never change a system without that person's yes.
 
-**In class:** instructions 1 to 5. **At home:** the rest, the practice questions and `NOTES.md`.
+**In class:** instructions 1 to 5. **At home:** the rest, [the practice questions](https://panaversity.github.io/learn-ai-vs-ai-cybersecurity/practice/step-31.html) and `NOTES.md`.
 
 ### In class
 
@@ -132,7 +132,7 @@ Over a replayed night, Sentinel opens, investigates and proposes for every real 
 
 > 🏦 **Valmora's ask:** When the rival bank was robbed, it took them three days to say what happened. Farah wants Valmora to know in an hour, tell the regulator on time, and show any auditor, with evidence, that the bank's controls work.
 
-**In class:** instructions 1 to 4. **At home:** the rest, the practice questions and `NOTES.md`.
+**In class:** instructions 1 to 4. **At home:** the rest, [the practice questions](https://panaversity.github.io/learn-ai-vs-ai-cybersecurity/practice/step-32.html) and `NOTES.md`.
 
 ### In class
 
