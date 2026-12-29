@@ -946,7 +946,7 @@ Which guard on the students' ports prevents this? *Choose one.*
 - **C.** Only that of VLAN 30
 - **D.** Those of VLANs 20 and 30
 
-**76.** Each night, twenty recorders on ACC1 copy their video at the same time to one store on DIST, which has a port of 10 Gb/s. Both cables are up and otherwise empty. How fast can all these copies together be at most? *Choose one.*
+**76.** Each night, twenty recorders on ACC1 copy their video at the same time to one store in VLAN 10 on DIST, which has a port of 10 Gb/s. Both cables are up and otherwise empty. How fast can all these copies together be at most? *Choose one.*
 
 - **A.** 4 Gb/s
 - **B.** 1 Gb/s

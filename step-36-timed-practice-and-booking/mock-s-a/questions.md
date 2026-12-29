@@ -475,7 +475,7 @@ Whose password must be changed now? *Choose one.*
 >
 > **Constraints**
 >
-> 1. Tenants' letters come as PDF files, and must be in the search within a month.
+> 1. Only tenants' letters come as PDF files. They must be in the search within a month.
 > 2. The Sunday job may change the files of all buildings. A new job takes two weeks to build and test.
 > 3. Only the office can mark a letter as "accepted". Such a letter changes the contract.
 

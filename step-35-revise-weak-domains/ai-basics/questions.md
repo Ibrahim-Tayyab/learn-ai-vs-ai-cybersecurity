@@ -69,7 +69,7 @@ Which one should it take, if it wants the best score that fits? *Choose one.*
 > 1. A loan record may leave its bank only when everything that points to the member is taken out. Model files may always leave.
 > 2. The banks can exchange files once a night, and the training must end within two weeks.
 > 3. At most 5 of 100 good requests may be held by mistake.
-> 4. A member whose request is held gets a letter the same day. It must name the facts that really led to the decision.
+> 4. A member whose request is held gets a letter the same day. It must list every check that led to the decision, so that a clerk can repeat it by hand.
 
 **5.** How should the banks train the model? *Choose one.*
 
@@ -403,7 +403,7 @@ What should the university do with the model? *Choose one.*
 
 #### Case 6: Under every news story
 
-> Reef News in Suva lets readers comment in English, Fijian and Hindi. A ready-made model holds hateful comments back until an editor has read them. It can be trained again each month, on at least 500 new comments with a label.
+> Reef News in Suva lets readers comment in English, Fijian and Hindi. A ready-made model holds hateful comments back. It can be trained again each month, if there are at least 500 new hateful comments. A few wrong ones among them do no harm, and the site has enough harmless ones.
 >
 > Readers can flag a missed comment. Only those who pay can do so, with one account each. In April, editors agreed with 48 of 50 flags that ten or more readers shared. The editors can label 300 comments a month. They also read 200 published comments a month, from the English pages, to see what was missed.
 >
@@ -449,9 +449,9 @@ Which ones should be used for the next training? *Choose one.*
 
 ```text
 month     comments   held back   missed, in the 200 that were read
-June      40,000     1,200       3
-July      22,000       660       3
-August    21,000       630       4
+June      40,000     1,200       1
+July      22,000       660       1
+August    21,000       630       1
 ```
 
 What should the team do first? *Choose one.*

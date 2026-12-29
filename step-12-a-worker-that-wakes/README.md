@@ -28,7 +28,7 @@ Sentinel stops being something you ask and becomes something that watches. Alert
 
 ## Why this step matters
 
-Attacks happen at night, at machine speed. A worker that only answers questions can't defend anything. Queues give at-least-once delivery, so Sentinel must handle duplicates; a Durable Object gives each company one consistent place for its state; a durable harness lets an investigation survive a restart. Flooding it with duplicates in the same step teaches the rule that matters most for a watcher: never act twice, and never wake forever.
+Attacks happen at night, at machine speed. A worker that only answers questions can't defend anything. Queues give at-least-once delivery, so Sentinel must handle duplicates; a Durable Object gives each company one consistent place for its state; a durable harness lets an investigation survive a restart. Flooding it with duplicates in the same step teaches the rule that matters most for a watcher: never act twice, and never wake forever. A watcher must also notice silence: when a message that always comes doesn't come, something may be wrong.
 
 ## What you will learn
 

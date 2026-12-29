@@ -212,12 +212,12 @@ Which change may be merged? *Choose one.*
 - **C.** Change 104
 - **D.** Change 103
 
-**2.** The model is fooled by 8 of the 200 evals. A scanner now finds 20 new attacks, and a person has repeated them all. Five of the 20 fool the model. Nothing in the worker has changed. What should happen at the next change? *Choose one.*
+**2.** The model is fooled by 8 of the 200 evals. A scanner now finds five new attacks. A person repeats them, and all five fool the model again. Nothing in the worker has changed. What should happen at the next change? *Choose one.*
 
 - **A.** The run fails, and the worker is repaired first
-- **B.** The run fails, and the limit goes to 6 percent with the change
-- **C.** The run passes, and the 20 attacks stay in the set
-- **D.** The run fails, and the 20 attacks wait outside the set
+- **B.** The run fails, and the limit goes to 7 percent with the change
+- **C.** The run passes, and the five attacks join the set
+- **D.** The run fails, and the five attacks wait outside the set
 
 **3.** The suite runs three times on the same change. The model is fooled 9 times, then 12 times, then 10 times. What should the team change in the suite? *Choose one.*
 
@@ -336,7 +336,7 @@ What should the theatre change? *Choose one.*
 
 **1. D.** It has no failed architecture test, and 9 of 200 is under the limit of 10. The number has risen, but the rule doesn't ask about last month. (A) gives better answers, but 11 of 200 is 5.5 percent. (B) looks only at the two columns of numbers. Change 104 also touches the limit. (C) has the good numbers, but it also raises the limit. That needs a change of its own, from Aino (constraint 2). *PCCD-F Paper S, Domain 2 (SecAI+ 2: Securing AI systems).* *Read:* [Key concepts](#key-concepts)
 
-**2. A.** Now 13 of 220 evals fool the model, and that is 5.9 percent. The limit allows 11. The scanner has shown a real weakness, so that is what must be repaired. (B) moves the limit together with another change, and only Aino may move it at all (constraint 2). (C) is right for 11 or fewer. Here it is 13. (D) makes the run green again, but the attacks work, and the rule puts them into the set the same day (constraint 3). *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* *Read:* [Instructions](#instructions)
+**2. A.** Now 13 of 205 evals fool the model, and that is 6.3 percent. The limit allows 10. The scanner has shown a real weakness, so that is what must be repaired. (B) moves the limit together with another change, and only Aino may move it at all (constraint 2). (C) is right for 10 or fewer. Here it is 13. (D) makes the run green again, but the attacks work, and the rule puts them into the set the same day (constraint 3). *PCCD-F Paper S, Domain 3 (SecAI+ 3: AI-assisted security).* *Read:* [Instructions](#instructions)
 
 **3. C.** At temperature 1, the model picks its words much more by chance than it does for passengers. The suite must test the model as the live worker runs it, at 0. (A) is simple. But chance still decides, and at a setting that no passenger meets. (B) lets a weak change through as soon as it is lucky once. (D) is right when the live worker also answers partly by chance. Here it gives a steady number for a setting that no passenger meets. *PCCD-F Paper S, Domain 1 (SecAI+ 1: Basic AI concepts related to cybersecurity).* *Read:* [Google: Machine Learning Glossary](https://developers.google.com/machine-learning/glossary)
 

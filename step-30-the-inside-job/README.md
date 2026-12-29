@@ -312,7 +312,7 @@ refund  prepared by   approved by   amount
 
 What should the agency change? *Choose one.*
 
-- **A.** Store the manager's own sign-in with each approval
+- **A.** Store with each approval which manager was signed in
 - **B.** Let the Worker write the manager's name in a note
 - **C.** Give the page a second service account for approvals
 - **D.** Let the managers sign a printed list every Friday

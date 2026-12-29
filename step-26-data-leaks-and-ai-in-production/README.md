@@ -187,7 +187,7 @@ Be my teacher for this step. Ask me for two ways that data could leave through a
 
 > Doi Cover, a travel insurer in Chiang Mai, has an AI worker that answers customers in a web chat. The model can put the address of a picture into its text. The worker's server then fetches it for the answer. A gateway counts the cost of each model call, by claim and by customer.
 >
-> The worker looks up claims, and it sends forms to a partner clinic. A normal day brings 200 claims. Most cost 20 cents, but two or three long hospital claims cost up to 6 dollars each.
+> The worker looks up claims, and it sends forms to a partner clinic. A normal day brings 100 claims. Most cost 20 cents, but two or three long hospital claims cost up to 6 dollars each.
 >
 > **Constraints**
 >

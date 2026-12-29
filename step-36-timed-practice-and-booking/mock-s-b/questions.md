@@ -648,7 +648,7 @@ The four phones of P-301 are all different, and all broken. Which control answer
 - **A.** A lower limit for payment, $400
 - **B.** A comparison with photos of earlier claims
 - **C.** A handler for every claim before payment
-- **D.** A handler, from $500 per policy in a month
+- **D.** A handler, once a policy would pass $500 in a month
 
 **55.** On day 80, a customer complains about a refusal, and the team can't repeat the decision. What should the insurer change? *Choose one.*
 

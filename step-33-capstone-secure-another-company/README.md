@@ -303,7 +303,7 @@ Atsuta Glass is another client. What should the server do? *Choose one.*
 - **C.** Refuse the alert, and ask for a new one
 - **D.** File the alert under both of the firms
 
-**9.** A brewery in Meknes gets an AI worker that already works for other firms. It may close a kind of alert alone after 100 checked alerts of that kind from the brewery itself, with at least 95 right. The checks show:
+**9.** A brewery in Meknes gets an AI worker that already works for other firms. It may close a kind of alert alone after 100 checked alerts of that kind from the brewery itself, with at least 95 percent of them right. The checks show:
 
 ```text
               other firms          the brewery

@@ -763,7 +763,7 @@ What is missing? *Choose one.*
 > **Constraints**
 >
 > 1. Guests use the internet, and the DNS server 10.20.40.53 on UDP port 53. They may reach nothing else inside.
-> 2. The web shop on 10.20.40.10 must be open to everybody on TCP port 443.
+> 2. The web shop on 10.20.40.10 must be open to customers on the internet, on TCP port 443.
 > 3. Only the accountants, 10.20.10.96 to 10.20.10.111, may open the payroll server.
 
 **51.** A test shows that a guest can open the login page of a till. Which change to GUEST-IN is right? *Choose one.*
@@ -1101,7 +1101,7 @@ What should be changed? *Choose one.*
 > 1. A trunk carries only VLANs that are in use on it. VLAN 30 was given up last week, and VLAN 40 for X-ray is new.
 > 2. VLAN 99 is the native VLAN of every trunk.
 > 3. SW1 also gets a channel to router R1. It carries VLAN 50, the subnet that joins SW1 and R1, and VLAN 10, whose gateway is on R1.
-> 4. At three o'clock, sixty PCs behind R1 copy files to a store on SW2. Together they could use 2.7 Gb/s.
+> 4. At three o'clock, sixty PCs behind R1 copy files to a store on SW2. Together they could use 2.7 Gb/s. The channel to R1 and the store's own port are fast enough for that.
 
 **74.** What brings the second link into the channel? *Choose one.*
 
