@@ -1,0 +1,14 @@
+# SYNTHETIC invented sample logs. PREP NOT GRADED. No real people, hosts, or systems. Addresses use documentation ranges (192.0.2.0/24, 198.51.100.0/24).
+{"time": "09:01", "event": "login_success", "user": "synthetic.amina", "role": "staff", "source": "192.0.2.10", "host": "synthetic-ws1"}
+{"time": "09:05", "event": "login_failure", "user": "synthetic.bilal", "role": "staff", "source": "198.51.100.7", "host": "synthetic-ws2"}
+{"time": "09:06", "event": "login_failure", "user": "synthetic.bilal", "role": "staff", "source": "198.51.100.7", "host": "synthetic-ws2"}
+{"time": "09:07", "event": "login_failure", "user": "synthetic.bilal", "role": "staff", "source": "198.51.100.7", "host": "synthetic-ws2"}
+{"time": "09:08", "event": "login_failure", "user": "synthetic.bilal", "role": "staff", "source": "198.51.100.7", "host": "synthetic-ws2"}
+{"time": "09:09", "event": "login_failure", "user": "synthetic.bilal", "role": "staff", "source": "198.51.100.7", "host": "synthetic-ws2"}
+{"time": "09:10", "event": "login_failure", "user": "synthetic.bilal", "role": "staff", "source": "198.51.100.7", "host": "synthetic-ws2"}
+{"time": "03:12", "event": "login_success", "user": "synthetic.admin", "role": "admin", "source": "192.0.2.20", "host": "synthetic-srv1"}
+{"time": "10:00", "event": "security_tool_heartbeat_missed", "tool": "synthetic-edr", "host": "synthetic-ws3"}
+{"time": "10:15", "event": "egress_denied", "host": "synthetic-ws1", "destination": "198.51.100.99"}
+{"time": "10:16", "event": "egress_denied", "host": "synthetic-ws1", "destination": "198.51.100.99"}
+{"time": "10:17", "event": "egress_denied", "host": "synthetic-ws1", "destination": "198.51.100.99"}
+{"time": "11:00", "event": "login_success", "user": "synthetic.amina", "role": "staff", "source": "192.0.2.10", "host": "synthetic-ws1"}
