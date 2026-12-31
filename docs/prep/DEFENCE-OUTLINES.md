@@ -1,7 +1,7 @@
 # Defence outlines — 7 defences (PREP NOT GRADED)
 
 Upstream: recorded defence at steps **8, 14, 18, 22, 27, 30, 33**,
-≤5 minutes, screen recording with **Carlo's own voice**, talk don't
+≤5 minutes, screen recording with **Mohammed Ibrahim Memon's own voice**, talk don't
 read, grader may ask a short live defence. Never show a secret, real
 system, or real data. These are rehearsal prompts only — **no script,
 no cloned voice, nothing recorded yet.**

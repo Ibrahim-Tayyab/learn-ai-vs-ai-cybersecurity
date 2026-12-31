@@ -23,7 +23,7 @@ Breaking any ethics rule fails the bootcamp (upstream).
 - [ ] Law: Pakistan PECA 2016 (as amended) — read the Act itself
 - [ ] Secrets out of git (`lab/secrets/`, `.env`, tokens); secret
       scanning + push protection on; rotate immediately if leaked
-- [ ] Step 00 gate: pledge signed by Carlo personally, scope filled,
+- [ ] Step 00 gate: pledge signed by Mohammed Ibrahim Memon personally, scope filled,
       fence tests recorded per agent — no later step counts before it
 
 This prep folder contains **no offensive instructions** beyond naming

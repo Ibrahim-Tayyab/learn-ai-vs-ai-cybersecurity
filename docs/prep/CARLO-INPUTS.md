@@ -1,4 +1,4 @@
-# Carlo inputs needed — Bootcamp 8 (PREP NOT GRADED)
+# Mohammed Ibrahim Memon inputs needed — Bootcamp 8 (PREP NOT GRADED)
 
 In order. Nothing graded can start until #1–#3 are answered.
 

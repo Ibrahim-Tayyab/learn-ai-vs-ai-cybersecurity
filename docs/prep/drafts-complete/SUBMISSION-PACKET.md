@@ -1,14 +1,14 @@
 # Submission packet DRAFT — B8 AI vs AI Cybersecurity
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP NOT GRADED.** Written by Muse 30 Dec 2026. No evidence, score, lab/hardware result, or Carlo wording is claimed. Carlo approves/edits before any use.
+> **DRAFT — PREP NOT GRADED.** Written by Muse 30 Dec 2026 for Mohammed Ibrahim Memon to approve/edit in his own words; not evidence or his own words yet — see [prep README](../README.md) for status and finalization.
 
 Source: upstream SUBMITTING.md read 30 Dec 2026. **Submission form link is not public yet** ("the link will be added here before the first cohort starts") and no deadline is stated. Do not invent either; ask admin.
 
-## Form fields (draft answers — Carlo confirms each)
-- Name / contact: Mohammed Ibrahim Memon (Carlo) — [CARLO confirm contact to submit]
+## Form fields (draft answers — Mohammed Ibrahim Memon confirms each)
+- Name / contact: Mohammed Ibrahim Memon — [CARLO confirm contact to submit]
 - Where you study / student ID: GIAIC, roll number 00169481 — [CARLO confirm this is the ID admin wants]
 - Fork URL: https://github.com/Ibrahim-Tayyab/learn-ai-vs-ai-cybersecurity
 - Last step completed: none yet (graded 0%, Step 00 not started — hardware blocker)
-- Live Sentinel URL: none yet — only after real deployment on Carlo's bootcamp-only account
+- Live Sentinel URL: none yet — only after real deployment on Mohammed Ibrahim Memon's bootcamp-only account
 - Fast track: [CARLO — only if CCNA holder + step 8 AI-closed lab passed; do not claim otherwise]
 - Latest defence video link: none yet — own voice only
 
@@ -17,7 +17,7 @@ Source: upstream SUBMITTING.md read 30 Dec 2026. **Submission form link is not p
 - [ ] Work committed/pushed + `step-NN-done` tag (fix = `-v2`, grader reads highest)
 - [ ] `NOTES.md`: live URLs top, design call before work, agent used, AI-closed check, 3 reflection lines
 - [ ] Security steps 13–33: `FINDINGS.md` + `evidence/` loop per weakness (found → attacked in own lab → fixed → test → detection rule)
-- [ ] Drill plan Carlo approved + results (detect/contain times, misses) — only real drills
+- [ ] Drill plan Mohammed Ibrahim Memon approved + results (detect/contain times, misses) — only real drills
 - [ ] From step 11: cross-tenant suite passing, last run in evidence
 - [ ] Defence steps 8/14/18/22/27/30/33: defence video link in NOTES.md
 - [ ] Exam steps 34–36: `work/` folders

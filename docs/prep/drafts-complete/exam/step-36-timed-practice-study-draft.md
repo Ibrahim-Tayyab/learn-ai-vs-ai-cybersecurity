@@ -1,14 +1,14 @@
 # Exam study DRAFT — Step 36 Timed Practice and Booking (B8 AI vs AI Cybersecurity)
 
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP NOT GRADED.** Written by Muse 30 Dec 2026 as a starting draft only. Nothing here is evidence, a score, a lab/hardware result, or Carlo's own words yet. Carlo must approve/edit in his own words before any of it is used in a step folder. Do not copy verbatim into NOTES.md.
+> **DRAFT — PREP NOT GRADED.** Written by Muse 30 Dec 2026 for Mohammed Ibrahim Memon to approve/edit in his own words; not evidence or his own words yet — see [prep README](../../README.md) for status and finalization.
 
-**No score is claimed anywhere in this draft.** No diagnostic, mock, or exam has been sat for this bootcamp. Every score cell stays blank until Carlo sits it under the stated conditions.
+**No score is claimed anywhere in this draft.** No diagnostic, mock, or exam has been sat for this bootcamp. Every score cell stays blank until Mohammed Ibrahim Memon sits it under the stated conditions.
 
 ## Study topics (from upstream step titles — revise from your own fork/work)
-- Gate met on one paper but not the other: sit ready paper vs wait — Carlo's call
-- Booking/fees/dates only from official sources, confirmed by Carlo
+- Gate met on one paper but not the other: sit ready paper vs wait — Mohammed Ibrahim Memon's call
+- Booking/fees/dates only from official sources, confirmed by Mohammed Ibrahim Memon
 
-## Method draft (Carlo approve/edit)
+## Method draft (Mohammed Ibrahim Memon approve/edit)
 1. Blueprint first: map each exam objective to the step folder in your fork that proves it; list objectives with no proof as weak domains.
 2. AI-closed recall: close AI/notes, write the explanation/commands from memory, then check against your own work. Log every miss.
 3. Planted-fault / scenario drills on a throwaway branch or paper only — never on graded evidence.
@@ -18,11 +18,11 @@
 ## Score log (blank — no scores yet)
 | Sitting | Date (real, when sat) | Score (only if really sat) | Misses logged + retest plan |
 |---|---|---|---|
-| Timed practice Paper N | [blank — Carlo fills after sitting] | [blank] | [misses logged?] |
-| Timed practice Paper S | [blank — Carlo fills after sitting] | [blank] | [misses logged?] |
+| Timed practice Paper N | [blank — Mohammed Ibrahim Memon fills after sitting] | [blank] | [misses logged?] |
+| Timed practice Paper S | [blank — Mohammed Ibrahim Memon fills after sitting] | [blank] | [misses logged?] |
 
-## Readiness gate draft (Carlo sets the bar, admin confirms booking rules)
+## Readiness gate draft (Mohammed Ibrahim Memon sets the bar, admin confirms booking rules)
 - [ ] Every blueprint objective mapped to own work or a named weak domain with a revision date
 - [ ] Weak domains retested AI-closed, misses closed by evidence not by feeling
 - [ ] Timed practice completed under real time, no AI, results logged above honestly
-- [ ] Exam fee/date/booking decision made by Carlo; form/cohort route confirmed with admin (not invented here)
+- [ ] Exam fee/date/booking decision made by Mohammed Ibrahim Memon; form/cohort route confirmed with admin (not invented here)
